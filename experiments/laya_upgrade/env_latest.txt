@@ -1,0 +1,7 @@
+python: 3.14.7 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 10:13:42) [Clang 20.1.8 ] executable=/Users/tanishkbansode/projects/TSP-Laya/model/.venv/bin/python
+laya: 0.7.0 (/Users/tanishkbansode/projects/TSP-Laya/model/.venv/lib/python3.14/site-packages/laya/__init__.py)
+torch: 2.14.1 mps=True
+transformers: 5.19.0
+safetensors: 0.8.0
+vegaml: 0.20.8 file=/Users/tanishkbansode/projects/TSP-Laya/model/.venv/lib/python3.14/site-packages/vegaml/__init__.py
+cryptography: 51.0.1

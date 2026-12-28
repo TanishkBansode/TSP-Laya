@@ -17,6 +17,7 @@ Evaluates Laya on held-out test instances from tsp_dataset_1000.json:
 Usage:
   model/.venv/bin/python benchmark.py
   model/.venv/bin/python benchmark.py --num 50
+  model/.venv/bin/python benchmark.py --num 5 --out experiments/laya_upgrade/benchmark_smoke5_latest.json
 """
 
 import argparse
@@ -249,6 +250,16 @@ def select_stratified_instances(dataset, total_instances=50):
     k_med = min(len(b_medium), 11)
     k_large = min(len(b_large), 18)
     k_xlarge = total_instances - (k_small + k_med + k_large)
+    if k_xlarge < 0:
+        # --num below the 35-instance cap sum: trim the largest buckets
+        # first so the selection has exactly total_instances entries.
+        # (num=50 is unaffected: k_xlarge=15 there, as before.)
+        excess = -k_xlarge
+        k_xlarge = 0
+        cut = min(excess, k_large); k_large -= cut; excess -= cut
+        cut = min(excess, k_med); k_med -= cut; excess -= cut
+        if excess:
+            k_small = max(0, k_small - excess)
 
     selected = []
     selected.extend(sorted(b_small[:k_small], key=lambda i: len(dataset[i]["coordinates"])))
@@ -259,7 +270,7 @@ def select_stratified_instances(dataset, total_instances=50):
     return selected
 
 
-def run_benchmark(num_instances=50, model_path=MODEL_PATH):
+def run_benchmark(num_instances=50, model_path=MODEL_PATH, out_path=None):
     print("=" * 96)
     print(f"        TSP-LAYA BENCHMARK ({num_instances} HELD-OUT TEST INSTANCES)")
     print("=" * 96)
@@ -276,7 +287,18 @@ def run_benchmark(num_instances=50, model_path=MODEL_PATH):
     print(f"Loading Laya Decision Agent from: {model_path} ...")
     from laya.agent import Agent
     agent = Agent(model_path)
-    print(f"Agent loaded on device: {agent.device} ({agent.dtype})\n")
+    try:
+        import laya as _laya
+        laya_version = getattr(_laya, "__version__", None)
+    except Exception:
+        laya_version = None
+    try:
+        agent_dtype_for_1 = str(agent.dtype_for(1))
+    except Exception as e:
+        agent_dtype_for_1 = f"unavailable ({type(e).__name__})"
+    agent_backend = getattr(agent, "backend", None)
+    print(f"Agent loaded on device: {agent.device} ({agent.dtype}); "
+          f"dtype_for(1)={agent_dtype_for_1}; backend={agent_backend}; laya={laya_version}\n")
 
     results = []
     print(f"{'#':<3} | {'Inst':<5} | {'Nodes':<5} | {'LKH Opt':<8} | {'Laya Raw':<8} | {'Laya Gap':<9} | {'NN Raw':<8} | {'NN Gap':<9} | {'Laya+2O':<8} | {'L+2O Gap':<9} | {'NN+2O Gap':<9} | {'Win?'}")
@@ -442,6 +464,12 @@ def run_benchmark(num_instances=50, model_path=MODEL_PATH):
 
     # Save to JSON
     report = {
+        "laya_version": laya_version,
+        "agent_device": str(agent.device),
+        "agent_dtype": str(agent.dtype),
+        "agent_dtype_for_1": agent_dtype_for_1,
+        "agent_backend": str(agent_backend) if agent_backend is not None else None,
+        "model_path": model_path,
         "timestamp": time.time(),
         "total_instances": len(results),
         "total_time_sec": total_time,
@@ -459,14 +487,16 @@ def run_benchmark(num_instances=50, model_path=MODEL_PATH):
         "bucket_stats": bucket_stats,
         "instance_results": results,
     }
-    with open("benchmark_results_batch50.json", "w") as f:
+    output_path = out_path or "benchmark_results_batch50.json"
+    with open(output_path, "w") as f:
         json.dump(report, f, indent=2)
-    print("\nSaved detailed benchmark data to benchmark_results_batch50.json\n")
+    print(f"\nSaved detailed benchmark data to {output_path}\n")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Multi-Instance Batch Benchmark for Laya Decision Model")
     parser.add_argument("--num", type=int, default=50, help="Number of held-out instances to benchmark (default: 50)")
     parser.add_argument("--model", type=str, default=MODEL_PATH, help="Path to checkpoint (default: checkpoint_latest)")
+    parser.add_argument("--out", type=str, default=None, help="Output JSON path (default: benchmark_results_batch50.json; pass a custom path to avoid overwriting it)")
     args = parser.parse_args()
-    run_benchmark(num_instances=args.num, model_path=args.model)
+    run_benchmark(num_instances=args.num, model_path=args.model, out_path=args.out)

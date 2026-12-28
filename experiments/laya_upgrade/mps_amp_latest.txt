@@ -1,0 +1,13 @@
+env before load: None
+device: mps dtype: torch.float16
+backend attr: eager mps_amp_min_rows attr: 5
+amp_enabled: True
+dtype_for(1) = torch.float32
+dtype_for(2) = torch.float32
+dtype_for(3) = torch.float32
+dtype_for(4) = torch.float32
+dtype_for(5) = torch.float16
+dtype_for(6) = torch.float16
+dtype_for(7) = torch.float16
+dtype_for(8) = torch.float16
+dtype_for(9) = torch.float16

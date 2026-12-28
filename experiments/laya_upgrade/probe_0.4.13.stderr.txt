@@ -1,0 +1,8 @@
+laya=0.4.13 device=mps dtype=torch.float16 dtype_for(1)=torch.float32 load=1.77s
+#950 n=70 raw=7.9651 (+16.62%) +2opt=7.4397 (+8.93%) predict median=101.2ms mean=103.7ms wall=7.06s
+#32 n=27 raw=4.5259 (+4.84%) +2opt=4.3171 (+0.00%) predict median=102.3ms mean=102.0ms wall=2.55s
+#777 n=41 raw=5.0501 (+11.76%) +2opt=4.7215 (+4.49%) predict median=101.8ms mean=102.3ms wall=3.99s
+#913 n=41 raw=6.1501 (+22.80%) +2opt=5.3553 (+6.93%) predict median=101.7ms mean=101.5ms wall=3.96s
+#964 n=43 raw=5.5409 (+17.09%) +2opt=5.0678 (+7.09%) predict median=102.1ms mean=104.1ms wall=4.27s
+#99 n=47 raw=6.6287 (+16.11%) +2opt=5.7503 (+0.72%) predict median=104.5ms mean=105.0ms wall=4.73s
+wrote experiments/laya_upgrade/probe_0.4.13.json
