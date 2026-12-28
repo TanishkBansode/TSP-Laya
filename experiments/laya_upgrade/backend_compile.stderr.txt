@@ -1,0 +1,5 @@
+/Users/tanishkbansode/projects/TSP-Laya/model/.venv/lib/python3.14/site-packages/laya/agent.py:1031: RuntimeWarning: laya: backend 'compile' is unavailable (torch.compile is used on CUDA only here; mps runs eager); using the eager forward instead.
+  return backends.install(self, name, strict=strict, **options).name
+laya=0.7.0 device=mps dtype=torch.float16 dtype_for(1)=torch.float32 load=1.39s
+#950 n=70 raw=7.9651 (+16.62%) +2opt=7.4397 (+8.93%) predict median=102.7ms mean=104.8ms wall=7.13s
+wrote experiments/laya_upgrade/probe_latest_backend_compile_950.json

@@ -1,0 +1,19 @@
+==================================================================
+ Evaluating TSP Solver on Instance #950 (70 cities)
+==================================================================
+
+[1] LKH Optimal Tour Length:        6.8300 (Benchmark Target)
+[2] Nearest Neighbor Raw:          8.4396 (+23.57% gap)
+    Nearest Neighbor + 2-Opt:      7.0572 (+3.33% gap)
+
+[3] Loading Laya Decision Model: model/laya_tsp_model/checkpoint_latest ...
+  Solving tour with Laya policy...
+  Solved 50/70 cities ...
+------------------------------------------------------------------
+RESULTS SUMMARY:
+  * LKH Global Optimum:           6.8300  (100.0%)
+  * Nearest Neighbor (Raw):       8.4396  (+23.57% gap)
+  * Nearest Neighbor + 2-Opt:     7.0572  (+3.33% gap)
+  * Laya Decision Model (Raw):    7.9651  (+16.62% gap)
+  * Laya Decision Model + 2-Opt:  7.4397  (+8.93% gap)
+==================================================================

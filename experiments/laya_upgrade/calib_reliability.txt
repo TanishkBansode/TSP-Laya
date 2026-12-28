@@ -1,0 +1,39 @@
+Laya 0.7.0 calibration/reliability audit — first 400 rows of data/laya_valid.jsonl
+Checkpoint: model/laya_tsp_model/checkpoint_latest
+Confidence (primary): probability of the predicted choice, i.e. answers.next_city.probabilities[predicted_choice]
+  (predicted choice = answers.next_city.choice, verified against argmax: 0 mismatches in 400)
+  answer_confidence was also recorded: it was identical to probabilities[predicted_choice]
+  for every row (mean_abs_diff=0.0, max_abs_diff=0.0), so primary and answer_confidence metrics coincide.
+Bins: 15 equal-width bins on [0,1] via laya.evals.reliability_table(confidences, corrects, bins=15)
+n = 400, correct = 349, accuracy = 0.8725, mean_confidence = 0.823769
+ECE (count-weighted sum of bin gaps) = 0.062948
+ECE via laya.common.ece_score(conf, correct, bins=15) = 0.062948 (diff vs weighted-from-table = 0.0)
+brier_top1 = mean((confidence - correct)^2) = 0.083465
+Note: reliability_table returns only non-empty bins; empty bins are listed explicitly below.
+Observed confidence range: min 0.2757, max 0.9289 (no confidences in the top bin 0.9333-1.0000).
+The dominant bin (0.8667-0.9333) holds 277/400 = 69.25% of rows.
+
+ bin_lo   bin_hi    count   pct   mean_confidence   accuracy   gap=|acc-conf|   contrib.(count/n*gap)
+ 0.0000   0.0667        0   0.00%            -            -            -            0.000000
+ 0.0667   0.1333        0   0.00%            -            -            -            0.000000
+ 0.1333   0.2000        0   0.00%            -            -            -            0.000000
+ 0.2000   0.2667        0   0.00%            -            -            -            0.000000
+ 0.2667   0.3333        4   1.00%         0.3039    0.2500       0.0539        0.000539
+ 0.3333   0.4000        8   2.00%         0.3672    0.3750       0.0078        0.000156
+ 0.4000   0.4667       16   4.00%         0.4300    0.5000       0.0700        0.002798
+ 0.4667   0.5333       12   3.00%         0.5009    0.4167       0.0842        0.002527
+ 0.5333   0.6000       14   3.50%         0.5659    0.7143       0.1484        0.005195
+ 0.6000   0.6667       14   3.50%         0.6376    0.7143       0.0767        0.002686
+ 0.6667   0.7333       12   3.00%         0.7023    0.6667       0.0356        0.001068
+ 0.7333   0.8000       16   4.00%         0.7619    0.6875       0.0744        0.002974
+ 0.8000   0.8667       27   6.75%         0.8377    0.9259       0.0883        0.005958
+ 0.8667   0.9333      277  69.25%         0.9111    0.9675       0.0564        0.039047
+ 0.9333   1.0000        0   0.00%            -            -            -            0.000000
+ TOTAL                 400 100.00%         0.8238    0.8725       -            ECE=0.062948
+
+Reading: most lower populated bins are over-confident (accuracy < mean_confidence), except
+the 0.4000-0.4667 and 0.5333-0.6667 bins (small counts, n=14-16). The largest ECE
+contribution (0.0390 of 0.0629) comes from the dominant 0.8667-0.9333 bin, where accuracy
+0.9675 exceeds mean confidence 0.9111 (gap 0.0564; mild under-confidence in the top bin).
+Most rows sit at confidence ~0.91 (max observed 0.9289), which compresses the reliability
+diagram into the top bin.

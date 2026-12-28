@@ -1,0 +1,4 @@
+onnxruntime present: False
+onnx present: False
+ONNX attempt failed: ValueError: use laya.load(..., backend='onnx') or ONNXAgent
+laya.load onnx failed: ModuleNotFoundError: No module named 'onnxruntime'

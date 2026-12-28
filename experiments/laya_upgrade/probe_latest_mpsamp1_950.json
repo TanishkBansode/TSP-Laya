@@ -1,0 +1,2467 @@
+{
+  "laya_version": "0.7.0",
+  "model_path": "model/laya_tsp_model/checkpoint_latest",
+  "backend_arg": null,
+  "env": {
+    "LAYA_MPS_AMP_MIN_ROWS": "1"
+  },
+  "agent_signature": "(self, model_id_or_path: str = 'convaiinnovations/laya', device: str | None = None, token: str | None = None, subfolder: str | None = None, fast: bool = False, compile: bool = False, revision: str | None = None, expected_sha256: Dict[str, str] | None = None, lang_temperatures: Dict[str, Dict[str, Any]] | None = None, hooks=None, on_predict_start=None, on_predict_end=None, hooks_raise: bool = True, hooks_concurrent: bool = True, hooks_timeout: float | None = None, calibration: str | None = None, backend: str | None = None, compile_warmup: bool = True, compile_cache: bool = False, compile_mode: str = 'default', vegaml: bool | str | None = None)",
+  "has_dtype_for": true,
+  "load_error": null,
+  "instances": {
+    "950": {
+      "instance_id": 950,
+      "nodes": 70,
+      "lkh_len": 6.829973541202259,
+      "raw_len": 7.965074819121942,
+      "raw_gap_pct": 16.619409593201368,
+      "opt2_len": 7.439729173384656,
+      "opt2_gap_pct": 8.927642669536075,
+      "tour": [
+        0,
+        41,
+        48,
+        10,
+        12,
+        54,
+        51,
+        39,
+        2,
+        47,
+        5,
+        60,
+        44,
+        27,
+        6,
+        3,
+        62,
+        69,
+        63,
+        9,
+        30,
+        40,
+        57,
+        20,
+        7,
+        35,
+        26,
+        53,
+        56,
+        64,
+        16,
+        38,
+        58,
+        37,
+        24,
+        21,
+        52,
+        23,
+        14,
+        15,
+        13,
+        19,
+        18,
+        61,
+        50,
+        43,
+        8,
+        28,
+        55,
+        1,
+        25,
+        49,
+        67,
+        46,
+        36,
+        42,
+        32,
+        45,
+        11,
+        34,
+        66,
+        65,
+        59,
+        29,
+        31,
+        4,
+        33,
+        22,
+        17,
+        68
+      ],
+      "solve_wall_sec": 6.354434207998565,
+      "predict_ms_mean": 93.39262567621465,
+      "predict_ms_median": 69.86908350518206,
+      "predict_ms_min": 69.04708300135098,
+      "predict_ms_max": 1173.1921669997973,
+      "n_predict": 68,
+      "steps": [
+        {
+          "step": 0,
+          "curr_city": 0,
+          "cand_cities": [
+            41,
+            48,
+            69,
+            63,
+            62,
+            2,
+            3,
+            12
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 41,
+          "probs": {
+            "slot_0": 0.3575,
+            "slot_1": 0.2577,
+            "slot_2": 0.2006,
+            "slot_3": 0.0495,
+            "slot_4": 0.0627,
+            "slot_5": 0.0311,
+            "slot_6": 0.0207,
+            "slot_7": 0.0203
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 1173.1921669997973
+        },
+        {
+          "step": 1,
+          "curr_city": 41,
+          "cand_cities": [
+            48,
+            10,
+            12,
+            2,
+            17,
+            51,
+            54,
+            69
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 48,
+          "probs": {
+            "slot_0": 0.9071,
+            "slot_1": 0.0134,
+            "slot_2": 0.0125,
+            "slot_3": 0.0117,
+            "slot_4": 0.0239,
+            "slot_5": 0.0107,
+            "slot_6": 0.0104,
+            "slot_7": 0.0103
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 509.19137499295175
+        },
+        {
+          "step": 2,
+          "curr_city": 48,
+          "cand_cities": [
+            10,
+            12,
+            2,
+            54,
+            51,
+            47,
+            39,
+            17
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 10,
+          "probs": {
+            "slot_0": 0.3644,
+            "slot_1": 0.2867,
+            "slot_2": 0.1176,
+            "slot_3": 0.0519,
+            "slot_4": 0.0427,
+            "slot_5": 0.0228,
+            "slot_6": 0.0207,
+            "slot_7": 0.0932
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.3746249928372
+        },
+        {
+          "step": 3,
+          "curr_city": 10,
+          "cand_cities": [
+            12,
+            51,
+            54,
+            2,
+            39,
+            47,
+            17,
+            67
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 12,
+          "probs": {
+            "slot_0": 0.8414,
+            "slot_1": 0.0458,
+            "slot_2": 0.0528,
+            "slot_3": 0.0162,
+            "slot_4": 0.0126,
+            "slot_5": 0.0106,
+            "slot_6": 0.0104,
+            "slot_7": 0.0102
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.68583300476894
+        },
+        {
+          "step": 4,
+          "curr_city": 12,
+          "cand_cities": [
+            54,
+            51,
+            2,
+            39,
+            47,
+            17,
+            67,
+            3
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 54,
+          "probs": {
+            "slot_0": 0.4716,
+            "slot_1": 0.1624,
+            "slot_2": 0.2778,
+            "slot_3": 0.0239,
+            "slot_4": 0.0235,
+            "slot_5": 0.0163,
+            "slot_6": 0.0129,
+            "slot_7": 0.0115
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.53950000752229
+        },
+        {
+          "step": 5,
+          "curr_city": 54,
+          "cand_cities": [
+            51,
+            39,
+            2,
+            47,
+            67,
+            17,
+            31,
+            49
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 51,
+          "probs": {
+            "slot_0": 0.9053,
+            "slot_1": 0.0213,
+            "slot_2": 0.0176,
+            "slot_3": 0.011,
+            "slot_4": 0.0115,
+            "slot_5": 0.0114,
+            "slot_6": 0.0111,
+            "slot_7": 0.0107
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.89258399698883
+        },
+        {
+          "step": 6,
+          "curr_city": 51,
+          "cand_cities": [
+            39,
+            2,
+            67,
+            47,
+            17,
+            49,
+            31,
+            46
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 39,
+          "probs": {
+            "slot_0": 0.5557,
+            "slot_1": 0.1457,
+            "slot_2": 0.1109,
+            "slot_3": 0.0231,
+            "slot_4": 0.1049,
+            "slot_5": 0.0209,
+            "slot_6": 0.0201,
+            "slot_7": 0.0186
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.7289169911528
+        },
+        {
+          "step": 7,
+          "curr_city": 39,
+          "cand_cities": [
+            2,
+            47,
+            31,
+            4,
+            5,
+            60,
+            67,
+            49
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 2,
+          "probs": {
+            "slot_0": 0.8169,
+            "slot_1": 0.0891,
+            "slot_2": 0.0181,
+            "slot_3": 0.0269,
+            "slot_4": 0.0135,
+            "slot_5": 0.0113,
+            "slot_6": 0.0132,
+            "slot_7": 0.011
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.78925000294112
+        },
+        {
+          "step": 8,
+          "curr_city": 2,
+          "cand_cities": [
+            47,
+            3,
+            5,
+            60,
+            6,
+            27,
+            31,
+            62
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 47,
+          "probs": {
+            "slot_0": 0.9148,
+            "slot_1": 0.0165,
+            "slot_2": 0.0121,
+            "slot_3": 0.0116,
+            "slot_4": 0.011,
+            "slot_5": 0.0107,
+            "slot_6": 0.011,
+            "slot_7": 0.0124
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.84712500707246
+        },
+        {
+          "step": 9,
+          "curr_city": 47,
+          "cand_cities": [
+            5,
+            60,
+            6,
+            3,
+            27,
+            44,
+            31,
+            4
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 5,
+          "probs": {
+            "slot_0": 0.4564,
+            "slot_1": 0.2053,
+            "slot_2": 0.0776,
+            "slot_3": 0.1667,
+            "slot_4": 0.031,
+            "slot_5": 0.0216,
+            "slot_6": 0.0219,
+            "slot_7": 0.0195
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 73.99775000521913
+        },
+        {
+          "step": 10,
+          "curr_city": 5,
+          "cand_cities": [
+            60,
+            6,
+            27,
+            44,
+            3,
+            40,
+            4,
+            56
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 60,
+          "probs": {
+            "slot_0": 0.9191,
+            "slot_1": 0.0137,
+            "slot_2": 0.0126,
+            "slot_3": 0.0112,
+            "slot_4": 0.0116,
+            "slot_5": 0.0107,
+            "slot_6": 0.0106,
+            "slot_7": 0.0104
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.16508300148416
+        },
+        {
+          "step": 11,
+          "curr_city": 60,
+          "cand_cities": [
+            44,
+            6,
+            27,
+            3,
+            56,
+            4,
+            40,
+            57
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 44,
+          "probs": {
+            "slot_0": 0.8897,
+            "slot_1": 0.0264,
+            "slot_2": 0.0253,
+            "slot_3": 0.0121,
+            "slot_4": 0.0129,
+            "slot_5": 0.0116,
+            "slot_6": 0.0111,
+            "slot_7": 0.0109
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.15566701011267
+        },
+        {
+          "step": 12,
+          "curr_city": 44,
+          "cand_cities": [
+            27,
+            6,
+            56,
+            4,
+            7,
+            64,
+            3,
+            57
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 27,
+          "probs": {
+            "slot_0": 0.3231,
+            "slot_1": 0.1793,
+            "slot_2": 0.309,
+            "slot_3": 0.0207,
+            "slot_4": 0.0441,
+            "slot_5": 0.0886,
+            "slot_6": 0.0187,
+            "slot_7": 0.0164
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.45216699771117
+        },
+        {
+          "step": 13,
+          "curr_city": 27,
+          "cand_cities": [
+            6,
+            3,
+            40,
+            57,
+            62,
+            9,
+            7,
+            30
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 6,
+          "probs": {
+            "slot_0": 0.9205,
+            "slot_1": 0.0129,
+            "slot_2": 0.0115,
+            "slot_3": 0.0115,
+            "slot_4": 0.0108,
+            "slot_5": 0.0106,
+            "slot_6": 0.0116,
+            "slot_7": 0.0105
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.56737500149757
+        },
+        {
+          "step": 14,
+          "curr_city": 6,
+          "cand_cities": [
+            3,
+            40,
+            62,
+            57,
+            9,
+            30,
+            7,
+            56
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 3,
+          "probs": {
+            "slot_0": 0.9159,
+            "slot_1": 0.0154,
+            "slot_2": 0.013,
+            "slot_3": 0.0119,
+            "slot_4": 0.0112,
+            "slot_5": 0.011,
+            "slot_6": 0.0109,
+            "slot_7": 0.0107
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.86324999888893
+        },
+        {
+          "step": 15,
+          "curr_city": 3,
+          "cand_cities": [
+            62,
+            40,
+            69,
+            9,
+            30,
+            57,
+            63,
+            7
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 62,
+          "probs": {
+            "slot_0": 0.8426,
+            "slot_1": 0.0626,
+            "slot_2": 0.0239,
+            "slot_3": 0.0182,
+            "slot_4": 0.0165,
+            "slot_5": 0.0131,
+            "slot_6": 0.0114,
+            "slot_7": 0.0116
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.88249999994878
+        },
+        {
+          "step": 16,
+          "curr_city": 62,
+          "cand_cities": [
+            69,
+            40,
+            9,
+            30,
+            63,
+            57,
+            7,
+            20
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 69,
+          "probs": {
+            "slot_0": 0.879,
+            "slot_1": 0.0319,
+            "slot_2": 0.0267,
+            "slot_3": 0.0163,
+            "slot_4": 0.0129,
+            "slot_5": 0.0116,
+            "slot_6": 0.0109,
+            "slot_7": 0.0107
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.78945899754763
+        },
+        {
+          "step": 17,
+          "curr_city": 69,
+          "cand_cities": [
+            63,
+            9,
+            40,
+            30,
+            57,
+            20,
+            7,
+            17
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 63,
+          "probs": {
+            "slot_0": 0.9055,
+            "slot_1": 0.0177,
+            "slot_2": 0.0153,
+            "slot_3": 0.016,
+            "slot_4": 0.0106,
+            "slot_5": 0.0103,
+            "slot_6": 0.0101,
+            "slot_7": 0.0146
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.61033400148153
+        },
+        {
+          "step": 18,
+          "curr_city": 63,
+          "cand_cities": [
+            9,
+            30,
+            40,
+            57,
+            17,
+            68,
+            20,
+            7
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 9,
+          "probs": {
+            "slot_0": 0.428,
+            "slot_1": 0.3012,
+            "slot_2": 0.1384,
+            "slot_3": 0.0259,
+            "slot_4": 0.0348,
+            "slot_5": 0.0307,
+            "slot_6": 0.0207,
+            "slot_7": 0.0203
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.69466700684279
+        },
+        {
+          "step": 19,
+          "curr_city": 9,
+          "cand_cities": [
+            30,
+            40,
+            57,
+            20,
+            7,
+            35,
+            56,
+            26
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 30,
+          "probs": {
+            "slot_0": 0.9205,
+            "slot_1": 0.014,
+            "slot_2": 0.0115,
+            "slot_3": 0.0108,
+            "slot_4": 0.0111,
+            "slot_5": 0.0108,
+            "slot_6": 0.0108,
+            "slot_7": 0.0106
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.84354100131895
+        },
+        {
+          "step": 20,
+          "curr_city": 30,
+          "cand_cities": [
+            40,
+            57,
+            20,
+            7,
+            35,
+            56,
+            26,
+            53
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 40,
+          "probs": {
+            "slot_0": 0.9229,
+            "slot_1": 0.0122,
+            "slot_2": 0.0111,
+            "slot_3": 0.0105,
+            "slot_4": 0.0111,
+            "slot_5": 0.0109,
+            "slot_6": 0.0107,
+            "slot_7": 0.0106
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.87241700699087
+        },
+        {
+          "step": 21,
+          "curr_city": 40,
+          "cand_cities": [
+            57,
+            20,
+            7,
+            35,
+            56,
+            53,
+            26,
+            4
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 57,
+          "probs": {
+            "slot_0": 0.9074,
+            "slot_1": 0.0175,
+            "slot_2": 0.0168,
+            "slot_3": 0.0125,
+            "slot_4": 0.0131,
+            "slot_5": 0.0109,
+            "slot_6": 0.0104,
+            "slot_7": 0.0114
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.09041700803209
+        },
+        {
+          "step": 22,
+          "curr_city": 57,
+          "cand_cities": [
+            20,
+            7,
+            35,
+            26,
+            53,
+            56,
+            64,
+            16
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 20,
+          "probs": {
+            "slot_0": 0.7982,
+            "slot_1": 0.1145,
+            "slot_2": 0.025,
+            "slot_3": 0.0139,
+            "slot_4": 0.0125,
+            "slot_5": 0.0133,
+            "slot_6": 0.0119,
+            "slot_7": 0.0107
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.43566699919757
+        },
+        {
+          "step": 23,
+          "curr_city": 20,
+          "cand_cities": [
+            7,
+            35,
+            26,
+            53,
+            56,
+            64,
+            16,
+            58
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 7,
+          "probs": {
+            "slot_0": 0.9204,
+            "slot_1": 0.0142,
+            "slot_2": 0.0124,
+            "slot_3": 0.0112,
+            "slot_4": 0.0108,
+            "slot_5": 0.0105,
+            "slot_6": 0.0103,
+            "slot_7": 0.0102
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 73.53424999746494
+        },
+        {
+          "step": 24,
+          "curr_city": 7,
+          "cand_cities": [
+            35,
+            53,
+            26,
+            56,
+            64,
+            16,
+            58,
+            38
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 35,
+          "probs": {
+            "slot_0": 0.8271,
+            "slot_1": 0.0718,
+            "slot_2": 0.0351,
+            "slot_3": 0.0179,
+            "slot_4": 0.0162,
+            "slot_5": 0.0109,
+            "slot_6": 0.0107,
+            "slot_7": 0.0102
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.55341600405518
+        },
+        {
+          "step": 25,
+          "curr_city": 35,
+          "cand_cities": [
+            26,
+            53,
+            16,
+            56,
+            58,
+            38,
+            37,
+            64
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 26,
+          "probs": {
+            "slot_0": 0.9232,
+            "slot_1": 0.0125,
+            "slot_2": 0.0112,
+            "slot_3": 0.0107,
+            "slot_4": 0.0106,
+            "slot_5": 0.0106,
+            "slot_6": 0.0106,
+            "slot_7": 0.0106
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.73829200433102
+        },
+        {
+          "step": 26,
+          "curr_city": 26,
+          "cand_cities": [
+            53,
+            58,
+            16,
+            38,
+            37,
+            56,
+            64,
+            24
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 53,
+          "probs": {
+            "slot_0": 0.8803,
+            "slot_1": 0.0267,
+            "slot_2": 0.0239,
+            "slot_3": 0.0186,
+            "slot_4": 0.0179,
+            "slot_5": 0.0115,
+            "slot_6": 0.0108,
+            "slot_7": 0.0102
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.43520800268743
+        },
+        {
+          "step": 27,
+          "curr_city": 53,
+          "cand_cities": [
+            16,
+            56,
+            64,
+            58,
+            38,
+            37,
+            21,
+            24
+          ],
+          "chosen_slot": "slot_1",
+          "chosen_city": 56,
+          "probs": {
+            "slot_0": 0.2524,
+            "slot_1": 0.3798,
+            "slot_2": 0.2497,
+            "slot_3": 0.0326,
+            "slot_4": 0.0265,
+            "slot_5": 0.0237,
+            "slot_6": 0.0187,
+            "slot_7": 0.0166
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.09862499742303
+        },
+        {
+          "step": 28,
+          "curr_city": 56,
+          "cand_cities": [
+            64,
+            16,
+            22,
+            4,
+            21,
+            33,
+            38,
+            58
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 64,
+          "probs": {
+            "slot_0": 0.9107,
+            "slot_1": 0.0129,
+            "slot_2": 0.014,
+            "slot_3": 0.0171,
+            "slot_4": 0.0109,
+            "slot_5": 0.0126,
+            "slot_6": 0.0111,
+            "slot_7": 0.0108
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.04708300135098
+        },
+        {
+          "step": 29,
+          "curr_city": 64,
+          "cand_cities": [
+            16,
+            22,
+            21,
+            24,
+            38,
+            33,
+            58,
+            37
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 16,
+          "probs": {
+            "slot_0": 0.6703,
+            "slot_1": 0.179,
+            "slot_2": 0.0913,
+            "slot_3": 0.0142,
+            "slot_4": 0.0129,
+            "slot_5": 0.0115,
+            "slot_6": 0.0104,
+            "slot_7": 0.0104
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.1590409987839
+        },
+        {
+          "step": 30,
+          "curr_city": 16,
+          "cand_cities": [
+            38,
+            58,
+            37,
+            24,
+            21,
+            22,
+            23,
+            33
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 38,
+          "probs": {
+            "slot_0": 0.5207,
+            "slot_1": 0.2213,
+            "slot_2": 0.1015,
+            "slot_3": 0.0974,
+            "slot_4": 0.0241,
+            "slot_5": 0.0131,
+            "slot_6": 0.0111,
+            "slot_7": 0.0109
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.4149170012679
+        },
+        {
+          "step": 31,
+          "curr_city": 38,
+          "cand_cities": [
+            58,
+            37,
+            24,
+            21,
+            22,
+            23,
+            52,
+            33
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 58,
+          "probs": {
+            "slot_0": 0.765,
+            "slot_1": 0.1561,
+            "slot_2": 0.0172,
+            "slot_3": 0.014,
+            "slot_4": 0.0138,
+            "slot_5": 0.0119,
+            "slot_6": 0.0111,
+            "slot_7": 0.0109
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.41012499737553
+        },
+        {
+          "step": 32,
+          "curr_city": 58,
+          "cand_cities": [
+            37,
+            24,
+            21,
+            22,
+            23,
+            52,
+            33,
+            14
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 37,
+          "probs": {
+            "slot_0": 0.9208,
+            "slot_1": 0.013,
+            "slot_2": 0.0119,
+            "slot_3": 0.0109,
+            "slot_4": 0.0111,
+            "slot_5": 0.0109,
+            "slot_6": 0.0108,
+            "slot_7": 0.0107
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.8403750138823
+        },
+        {
+          "step": 33,
+          "curr_city": 37,
+          "cand_cities": [
+            24,
+            21,
+            22,
+            23,
+            52,
+            33,
+            14,
+            4
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 24,
+          "probs": {
+            "slot_0": 0.9136,
+            "slot_1": 0.0197,
+            "slot_2": 0.0122,
+            "slot_3": 0.0116,
+            "slot_4": 0.011,
+            "slot_5": 0.0107,
+            "slot_6": 0.0104,
+            "slot_7": 0.0107
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 71.04170900129247
+        },
+        {
+          "step": 34,
+          "curr_city": 24,
+          "cand_cities": [
+            21,
+            52,
+            22,
+            23,
+            14,
+            33,
+            19,
+            13
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 21,
+          "probs": {
+            "slot_0": 0.918,
+            "slot_1": 0.0135,
+            "slot_2": 0.0146,
+            "slot_3": 0.0111,
+            "slot_4": 0.0115,
+            "slot_5": 0.0108,
+            "slot_6": 0.0104,
+            "slot_7": 0.0101
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.69466699613258
+        },
+        {
+          "step": 35,
+          "curr_city": 21,
+          "cand_cities": [
+            22,
+            23,
+            52,
+            14,
+            33,
+            19,
+            15,
+            13
+          ],
+          "chosen_slot": "slot_2",
+          "chosen_city": 52,
+          "probs": {
+            "slot_0": 0.2545,
+            "slot_1": 0.1305,
+            "slot_2": 0.5001,
+            "slot_3": 0.049,
+            "slot_4": 0.0268,
+            "slot_5": 0.014,
+            "slot_6": 0.0125,
+            "slot_7": 0.0127
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.60595900111366
+        },
+        {
+          "step": 36,
+          "curr_city": 52,
+          "cand_cities": [
+            23,
+            14,
+            19,
+            13,
+            15,
+            22,
+            18,
+            61
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 23,
+          "probs": {
+            "slot_0": 0.7615,
+            "slot_1": 0.0903,
+            "slot_2": 0.0721,
+            "slot_3": 0.0175,
+            "slot_4": 0.0202,
+            "slot_5": 0.0174,
+            "slot_6": 0.011,
+            "slot_7": 0.01
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.16066698997747
+        },
+        {
+          "step": 37,
+          "curr_city": 23,
+          "cand_cities": [
+            14,
+            33,
+            22,
+            15,
+            19,
+            13,
+            18,
+            61
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 14,
+          "probs": {
+            "slot_0": 0.9069,
+            "slot_1": 0.0211,
+            "slot_2": 0.0167,
+            "slot_3": 0.0113,
+            "slot_4": 0.0114,
+            "slot_5": 0.011,
+            "slot_6": 0.0109,
+            "slot_7": 0.0108
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.528124993667
+        },
+        {
+          "step": 38,
+          "curr_city": 14,
+          "cand_cities": [
+            33,
+            15,
+            22,
+            19,
+            13,
+            18,
+            61,
+            4
+          ],
+          "chosen_slot": "slot_1",
+          "chosen_city": 15,
+          "probs": {
+            "slot_0": 0.061,
+            "slot_1": 0.7572,
+            "slot_2": 0.1023,
+            "slot_3": 0.0255,
+            "slot_4": 0.0203,
+            "slot_5": 0.0116,
+            "slot_6": 0.0112,
+            "slot_7": 0.0109
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.73170800483786
+        },
+        {
+          "step": 39,
+          "curr_city": 15,
+          "cand_cities": [
+            13,
+            19,
+            18,
+            61,
+            33,
+            50,
+            43,
+            22
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 13,
+          "probs": {
+            "slot_0": 0.5441,
+            "slot_1": 0.2239,
+            "slot_2": 0.0903,
+            "slot_3": 0.0287,
+            "slot_4": 0.0218,
+            "slot_5": 0.0519,
+            "slot_6": 0.0268,
+            "slot_7": 0.0127
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.66720799391624
+        },
+        {
+          "step": 40,
+          "curr_city": 13,
+          "cand_cities": [
+            19,
+            18,
+            61,
+            50,
+            43,
+            33,
+            22,
+            8
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 19,
+          "probs": {
+            "slot_0": 0.8633,
+            "slot_1": 0.0292,
+            "slot_2": 0.0541,
+            "slot_3": 0.0116,
+            "slot_4": 0.0106,
+            "slot_5": 0.0107,
+            "slot_6": 0.0103,
+            "slot_7": 0.0101
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 71.00749999517575
+        },
+        {
+          "step": 41,
+          "curr_city": 19,
+          "cand_cities": [
+            18,
+            61,
+            50,
+            43,
+            33,
+            22,
+            8,
+            1
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 18,
+          "probs": {
+            "slot_0": 0.7897,
+            "slot_1": 0.0986,
+            "slot_2": 0.0148,
+            "slot_3": 0.0129,
+            "slot_4": 0.0237,
+            "slot_5": 0.0397,
+            "slot_6": 0.0108,
+            "slot_7": 0.0098
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.37200000195298
+        },
+        {
+          "step": 42,
+          "curr_city": 18,
+          "cand_cities": [
+            61,
+            50,
+            43,
+            8,
+            33,
+            22,
+            1,
+            55
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 61,
+          "probs": {
+            "slot_0": 0.9178,
+            "slot_1": 0.0154,
+            "slot_2": 0.0127,
+            "slot_3": 0.0112,
+            "slot_4": 0.0115,
+            "slot_5": 0.0107,
+            "slot_6": 0.0103,
+            "slot_7": 0.0102
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.84200001170393
+        },
+        {
+          "step": 43,
+          "curr_city": 61,
+          "cand_cities": [
+            50,
+            43,
+            33,
+            8,
+            22,
+            1,
+            55,
+            28
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 50,
+          "probs": {
+            "slot_0": 0.9089,
+            "slot_1": 0.0243,
+            "slot_2": 0.0119,
+            "slot_3": 0.0117,
+            "slot_4": 0.0118,
+            "slot_5": 0.0108,
+            "slot_6": 0.0102,
+            "slot_7": 0.0102
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.23479200142901
+        },
+        {
+          "step": 44,
+          "curr_city": 50,
+          "cand_cities": [
+            43,
+            8,
+            55,
+            1,
+            28,
+            33,
+            25,
+            65
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 43,
+          "probs": {
+            "slot_0": 0.9197,
+            "slot_1": 0.0127,
+            "slot_2": 0.012,
+            "slot_3": 0.0111,
+            "slot_4": 0.0109,
+            "slot_5": 0.0117,
+            "slot_6": 0.011,
+            "slot_7": 0.0109
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.40599999891128
+        },
+        {
+          "step": 45,
+          "curr_city": 43,
+          "cand_cities": [
+            8,
+            55,
+            1,
+            28,
+            25,
+            33,
+            65,
+            29
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 8,
+          "probs": {
+            "slot_0": 0.9077,
+            "slot_1": 0.0158,
+            "slot_2": 0.0151,
+            "slot_3": 0.0128,
+            "slot_4": 0.0122,
+            "slot_5": 0.0156,
+            "slot_6": 0.0106,
+            "slot_7": 0.0103
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.11591699847486
+        },
+        {
+          "step": 46,
+          "curr_city": 8,
+          "cand_cities": [
+            28,
+            55,
+            1,
+            25,
+            65,
+            29,
+            59,
+            49
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 28,
+          "probs": {
+            "slot_0": 0.432,
+            "slot_1": 0.2517,
+            "slot_2": 0.2231,
+            "slot_3": 0.0258,
+            "slot_4": 0.0178,
+            "slot_5": 0.016,
+            "slot_6": 0.0163,
+            "slot_7": 0.0172
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.16970799304545
+        },
+        {
+          "step": 47,
+          "curr_city": 28,
+          "cand_cities": [
+            55,
+            1,
+            65,
+            29,
+            25,
+            59,
+            49,
+            46
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 55,
+          "probs": {
+            "slot_0": 0.8323,
+            "slot_1": 0.0404,
+            "slot_2": 0.0718,
+            "slot_3": 0.0125,
+            "slot_4": 0.0117,
+            "slot_5": 0.0107,
+            "slot_6": 0.0104,
+            "slot_7": 0.0101
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.3983330129413
+        },
+        {
+          "step": 48,
+          "curr_city": 55,
+          "cand_cities": [
+            1,
+            25,
+            29,
+            65,
+            59,
+            49,
+            46,
+            67
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 1,
+          "probs": {
+            "slot_0": 0.9174,
+            "slot_1": 0.0127,
+            "slot_2": 0.0124,
+            "slot_3": 0.0136,
+            "slot_4": 0.0113,
+            "slot_5": 0.0111,
+            "slot_6": 0.0108,
+            "slot_7": 0.0106
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 73.76012500026263
+        },
+        {
+          "step": 49,
+          "curr_city": 1,
+          "cand_cities": [
+            25,
+            29,
+            65,
+            59,
+            49,
+            46,
+            31,
+            67
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 25,
+          "probs": {
+            "slot_0": 0.8171,
+            "slot_1": 0.0364,
+            "slot_2": 0.0798,
+            "slot_3": 0.0224,
+            "slot_4": 0.0134,
+            "slot_5": 0.0105,
+            "slot_6": 0.0104,
+            "slot_7": 0.0101
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.8751669988269
+        },
+        {
+          "step": 50,
+          "curr_city": 25,
+          "cand_cities": [
+            29,
+            49,
+            59,
+            46,
+            65,
+            67,
+            31,
+            36
+          ],
+          "chosen_slot": "slot_1",
+          "chosen_city": 49,
+          "probs": {
+            "slot_0": 0.1022,
+            "slot_1": 0.7521,
+            "slot_2": 0.0455,
+            "slot_3": 0.0203,
+            "slot_4": 0.0375,
+            "slot_5": 0.018,
+            "slot_6": 0.0125,
+            "slot_7": 0.0118
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.47049999143928
+        },
+        {
+          "step": 51,
+          "curr_city": 49,
+          "cand_cities": [
+            67,
+            46,
+            29,
+            31,
+            59,
+            36,
+            4,
+            42
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 67,
+          "probs": {
+            "slot_0": 0.7476,
+            "slot_1": 0.0908,
+            "slot_2": 0.0803,
+            "slot_3": 0.0262,
+            "slot_4": 0.0221,
+            "slot_5": 0.0116,
+            "slot_6": 0.0108,
+            "slot_7": 0.0106
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.63804199767765
+        },
+        {
+          "step": 52,
+          "curr_city": 67,
+          "cand_cities": [
+            46,
+            36,
+            42,
+            17,
+            32,
+            68,
+            59,
+            29
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 46,
+          "probs": {
+            "slot_0": 0.8889,
+            "slot_1": 0.0332,
+            "slot_2": 0.0164,
+            "slot_3": 0.0149,
+            "slot_4": 0.0117,
+            "slot_5": 0.0116,
+            "slot_6": 0.0117,
+            "slot_7": 0.0116
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.86575000337325
+        },
+        {
+          "step": 53,
+          "curr_city": 46,
+          "cand_cities": [
+            36,
+            42,
+            59,
+            32,
+            29,
+            17,
+            68,
+            45
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 36,
+          "probs": {
+            "slot_0": 0.9201,
+            "slot_1": 0.0123,
+            "slot_2": 0.0122,
+            "slot_3": 0.011,
+            "slot_4": 0.0115,
+            "slot_5": 0.0116,
+            "slot_6": 0.0108,
+            "slot_7": 0.0104
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.48458300030325
+        },
+        {
+          "step": 54,
+          "curr_city": 36,
+          "cand_cities": [
+            42,
+            32,
+            68,
+            59,
+            45,
+            11,
+            17,
+            34
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 42,
+          "probs": {
+            "slot_0": 0.9075,
+            "slot_1": 0.0181,
+            "slot_2": 0.0125,
+            "slot_3": 0.0196,
+            "slot_4": 0.0108,
+            "slot_5": 0.0102,
+            "slot_6": 0.0108,
+            "slot_7": 0.0104
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.20208300289232
+        },
+        {
+          "step": 55,
+          "curr_city": 42,
+          "cand_cities": [
+            32,
+            45,
+            11,
+            68,
+            17,
+            34,
+            66,
+            59
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 32,
+          "probs": {
+            "slot_0": 0.9199,
+            "slot_1": 0.0136,
+            "slot_2": 0.0118,
+            "slot_3": 0.0112,
+            "slot_4": 0.011,
+            "slot_5": 0.0108,
+            "slot_6": 0.0108,
+            "slot_7": 0.011
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.60145899211057
+        },
+        {
+          "step": 56,
+          "curr_city": 32,
+          "cand_cities": [
+            45,
+            11,
+            68,
+            34,
+            66,
+            17,
+            59,
+            29
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 45,
+          "probs": {
+            "slot_0": 0.5443,
+            "slot_1": 0.3623,
+            "slot_2": 0.028,
+            "slot_3": 0.0224,
+            "slot_4": 0.0144,
+            "slot_5": 0.0109,
+            "slot_6": 0.0092,
+            "slot_7": 0.0085
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 71.27124999533407
+        },
+        {
+          "step": 57,
+          "curr_city": 45,
+          "cand_cities": [
+            11,
+            68,
+            34,
+            66,
+            17,
+            59,
+            29,
+            65
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 11,
+          "probs": {
+            "slot_0": 0.9229,
+            "slot_1": 0.0121,
+            "slot_2": 0.0117,
+            "slot_3": 0.0112,
+            "slot_4": 0.0107,
+            "slot_5": 0.0109,
+            "slot_6": 0.0104,
+            "slot_7": 0.0102
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 71.89958399976604
+        },
+        {
+          "step": 58,
+          "curr_city": 11,
+          "cand_cities": [
+            68,
+            34,
+            66,
+            17,
+            59,
+            29,
+            65,
+            31
+          ],
+          "chosen_slot": "slot_1",
+          "chosen_city": 34,
+          "probs": {
+            "slot_0": 0.1107,
+            "slot_1": 0.5345,
+            "slot_2": 0.2783,
+            "slot_3": 0.0242,
+            "slot_4": 0.0141,
+            "slot_5": 0.0129,
+            "slot_6": 0.013,
+            "slot_7": 0.0122
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.67033300700132
+        },
+        {
+          "step": 59,
+          "curr_city": 34,
+          "cand_cities": [
+            66,
+            68,
+            59,
+            29,
+            65,
+            17,
+            31,
+            4
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 66,
+          "probs": {
+            "slot_0": 0.9218,
+            "slot_1": 0.0121,
+            "slot_2": 0.0121,
+            "slot_3": 0.011,
+            "slot_4": 0.0112,
+            "slot_5": 0.0109,
+            "slot_6": 0.0107,
+            "slot_7": 0.0103
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.07829198846593
+        },
+        {
+          "step": 60,
+          "curr_city": 66,
+          "cand_cities": [
+            59,
+            68,
+            65,
+            29,
+            17,
+            31,
+            4,
+            33
+          ],
+          "chosen_slot": "slot_2",
+          "chosen_city": 65,
+          "probs": {
+            "slot_0": 0.1525,
+            "slot_1": 0.1161,
+            "slot_2": 0.5208,
+            "slot_3": 0.1092,
+            "slot_4": 0.0674,
+            "slot_5": 0.013,
+            "slot_6": 0.0108,
+            "slot_7": 0.0102
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.72733300062828
+        },
+        {
+          "step": 61,
+          "curr_city": 65,
+          "cand_cities": [
+            59,
+            29,
+            31,
+            68,
+            17,
+            4,
+            33,
+            22
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 59,
+          "probs": {
+            "slot_0": 0.8565,
+            "slot_1": 0.0657,
+            "slot_2": 0.0166,
+            "slot_3": 0.0131,
+            "slot_4": 0.0122,
+            "slot_5": 0.0116,
+            "slot_6": 0.0126,
+            "slot_7": 0.0118
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 69.8119579901686
+        },
+        {
+          "step": 62,
+          "curr_city": 59,
+          "cand_cities": [
+            29,
+            68,
+            17,
+            31,
+            4,
+            33,
+            22
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 29,
+          "probs": {
+            "slot_0": 0.9195,
+            "slot_1": 0.0132,
+            "slot_2": 0.0125,
+            "slot_3": 0.0111,
+            "slot_4": 0.0113,
+            "slot_5": 0.011,
+            "slot_6": 0.0108,
+            "slot_7": 0.0107
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.15508398762904
+        },
+        {
+          "step": 63,
+          "curr_city": 29,
+          "cand_cities": [
+            31,
+            17,
+            68,
+            4,
+            33,
+            22
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 31,
+          "probs": {
+            "slot_0": 0.4116,
+            "slot_1": 0.2441,
+            "slot_2": 0.141,
+            "slot_3": 0.0596,
+            "slot_4": 0.09,
+            "slot_5": 0.0249,
+            "slot_6": 0.0151,
+            "slot_7": 0.0137
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 70.14204098959453
+        },
+        {
+          "step": 64,
+          "curr_city": 31,
+          "cand_cities": [
+            4,
+            33,
+            22,
+            17,
+            68
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 4,
+          "probs": {
+            "slot_0": 0.9227,
+            "slot_1": 0.0127,
+            "slot_2": 0.0114,
+            "slot_3": 0.0113,
+            "slot_4": 0.0109,
+            "slot_5": 0.0103,
+            "slot_6": 0.0103,
+            "slot_7": 0.0102
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 75.9564589970978
+        },
+        {
+          "step": 65,
+          "curr_city": 4,
+          "cand_cities": [
+            33,
+            22,
+            17,
+            68
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 33,
+          "probs": {
+            "slot_0": 0.7831,
+            "slot_1": 0.1478,
+            "slot_2": 0.018,
+            "slot_3": 0.0137,
+            "slot_4": 0.0101,
+            "slot_5": 0.0091,
+            "slot_6": 0.0092,
+            "slot_7": 0.0091
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 80.50708299560938
+        },
+        {
+          "step": 66,
+          "curr_city": 33,
+          "cand_cities": [
+            22,
+            17,
+            68
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 22,
+          "probs": {
+            "slot_0": 0.9208,
+            "slot_1": 0.0146,
+            "slot_2": 0.013,
+            "slot_3": 0.0107,
+            "slot_4": 0.0103,
+            "slot_5": 0.0103,
+            "slot_6": 0.0102,
+            "slot_7": 0.01
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 81.42941699770745
+        },
+        {
+          "step": 67,
+          "curr_city": 22,
+          "cand_cities": [
+            17,
+            68
+          ],
+          "chosen_slot": "slot_0",
+          "chosen_city": 17,
+          "probs": {
+            "slot_0": 0.9021,
+            "slot_1": 0.0335,
+            "slot_2": 0.0114,
+            "slot_3": 0.0109,
+            "slot_4": 0.0109,
+            "slot_5": 0.0108,
+            "slot_6": 0.0106,
+            "slot_7": 0.01
+          },
+          "answer_keys": [
+            "action",
+            "answer_confidence",
+            "choice",
+            "confidence",
+            "probabilities",
+            "type"
+          ],
+          "predict_ms": 83.28270800120663
+        }
+      ]
+    }
+  },
+  "load_sec": 1.2752935840107966,
+  "device": "mps",
+  "dtype": "torch.float16",
+  "dtype_for_1": "torch.float16",
+  "dtype_for_2": "torch.float16",
+  "dtype_for_8": "torch.float16"
+}

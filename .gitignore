@@ -49,6 +49,11 @@ benchmark_base_laya.py
 .idea/
 .vscode/
 
+# Experiment bulk artifacts (full checkpoints / dataset staging copies)
+experiments/laya_upgrade/test_ckpt/
+experiments/kaggle_laya_070/dataset_ckpt/
+experiments/kaggle_laya_070/pull_check/
+
 # Logs & temp files
 *.log
 *.tmp

@@ -1,0 +1,15 @@
+{
+  "id": "bansodetanishk/tsp-laya-070-benchmark",
+  "title": "TSP Laya 070 Benchmark",
+  "code_file": "run_kaggle_benchmark.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "bansodetanishk/tsp-laya-ckpt-0413",
+    "bansodetanishk/tsp-lays"
+  ]
+}
